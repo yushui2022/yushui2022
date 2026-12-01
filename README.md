@@ -1,3 +1,12 @@
+<p>
+  <a href="https://www.socialydia.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/socialydia-dark.png">
+      <img src="assets/socialydia-light.png" height="34" alt="Socialydia">
+    </picture>
+  </a>
+</p>
+
 ### Orlando Liu
 
 **Socialydia CTO · Wencode CEO**
