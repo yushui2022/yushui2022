@@ -1,11 +1,5 @@
 <p>
-  <a href="https://www.socialydia.com"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/socialydia-dark.png">
-    <img src="assets/socialydia-light.png" height="34" alt="Socialydia">
-  </picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://kopi.video/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/kopi-dark.svg">
-    <img src="assets/kopi-light.svg" height="34" alt="Kopi">
-  </picture></a>
+  <a href="https://www.socialydia.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/socialydia-dark.png"><img src="assets/socialydia-light.png" height="34" alt="Socialydia"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://kopi.video/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kopi-dark.svg"><img src="assets/kopi-light.svg" height="34" alt="Kopi"></picture></a>
 </p>
 
 ### Orlando Liu
