@@ -16,4 +16,3 @@ Focused on IAA Product Globalization & B2B Automated Social Media Operations
 
 联系方式 / Contact：[xiaoyushui2022@163.com](mailto:xiaoyushui2022@163.com)
 
-微信号：xiaoyushui2022
