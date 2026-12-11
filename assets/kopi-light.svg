@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="430" viewBox="0 0 860 430" role="img" aria-labelledby="title">
+  <title id="title">Kopi</title>
+  <g fill="#161823">
+    <rect x="28" y="62" width="74" height="286" rx="30"/>
+    <path d="M83 208 181 112c14-14 37-14 51 0s14 36 0 50l-59 58 66 75c13 15 11 38-4 51-15 12-38 10-51-5L82 225Z"/>
+    <path fill-rule="evenodd" d="M337 124a112 112 0 1 1 0 224 112 112 0 0 1 0-224Zm0 66a46 46 0 1 0 0 92 46 46 0 0 0 0-92Z"/>
+    <rect x="471" y="218" width="64" height="180" rx="28"/>
+    <path fill-rule="evenodd" d="M583 124a112 112 0 1 1 0 224 112 112 0 0 1 0-224Zm0 66a46 46 0 1 0 0 92 46 46 0 0 0 0-92Z"/>
+    <rect x="720" y="147" width="74" height="201" rx="30"/>
+  </g>
+  <g fill="#5b3df5">
+    <path d="M720 83c0-16 17-26 31-18l58 34c14 8 14 28 0 36l-58 34c-14 8-31-2-31-18Z"/>
+    <path d="M817 28c7 25 12 30 37 37-25 7-30 12-37 37-7-25-12-30-37-37 25-7 30-12 37-37Z"/>
+  </g>
+</svg>
